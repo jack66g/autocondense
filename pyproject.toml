@@ -4,28 +4,31 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "autocondense"
-version = "0.1.0"
-description = "AI 编程智能体会话上下文自动压缩常驻服务（REST 核心层）"
-readme = "README.md"
+description = "直接作用于上下文的会话压缩引擎"
+# 编码声明：readme 按 UTF-8 读入，元数据标注 text/markdown; charset=UTF-8
+readme = { file = "README.md", content-type = "text/markdown; charset=UTF-8" }
 requires-python = ">=3.10"
-dependencies = [
-    "fastapi>=0.100",
-    "uvicorn>=0.23",
-    "httpx>=0.24",
-    "mcp>=2.0",
-]
+# 与仓库根目录 LICENSE 一致（Apache License 2.0）；文件本身由 setuptools 默认打包进 wheel
+license = { text = "Apache-2.0" }
+dependencies = []
+# 版本号单一来源：唯一真值在 autocondense/__init__.py 的 __version__
+dynamic = ["version"]
 
 [project.optional-dependencies]
-mcp = ["mcp>=2.0"]
 dev = ["pytest>=7"]
 
-[project.scripts]
-autocondense-service = "autocondense.service:main"
+[project.urls]
+Homepage = "https://github.com/jack66g/autocondense"
+Repository = "https://github.com/jack66g/autocondense"
+Issues = "https://github.com/jack66g/autocondense/issues"
 
 [tool.setuptools]
-package-dir = {"" = "plugins/autocondense"}
-packages = ["autocondense", "autocondense.hooks"]
+# 显式列出包：只打包 autocondense/ 下全部模块，不含 tests/ eval/ docs/ examples/
+packages = ["autocondense"]
+
+[tool.setuptools.dynamic]
+version = { attr = "autocondense.__version__" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["plugins/autocondense"]
+pythonpath = ["."]

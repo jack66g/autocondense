@@ -1,0 +1,1500 @@
+{
+  "generated_at": "2026-12-26T19:33:39+0800",
+  "scope_note": "",
+  "usable_tokens": 8000,
+  "reserve_tokens": 1500,
+  "modes": [
+    "ok",
+    "401",
+    "quota",
+    "timeout",
+    "badjson",
+    "length",
+    "http_500",
+    "http_429",
+    "garbage",
+    "script"
+  ],
+  "timeout_s": 0.5,
+  "server_delay_s": 1.0,
+  "fixtures": [
+    "chat_support",
+    "dev_autocondense"
+  ],
+  "strategies": [
+    "autocondense",
+    "blob_baseline"
+  ],
+  "hard_line": 0.9,
+  "cases": [
+    {
+      "mode": "ok",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:32+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.8705,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 32,
+      "submit_states": {
+        "done": 32
+      },
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 32,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 5.368
+    },
+    {
+      "mode": "ok",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:37+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.7785,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 14,
+      "compression_events": 21,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 21,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 21,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 1.068
+    },
+    {
+      "mode": "ok",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:38+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.80225,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 3,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 14,
+      "submit_states": {
+        "done": 8,
+        "pending": 2
+      },
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 14,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 2.045
+    },
+    {
+      "mode": "ok",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:40+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.06175,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 1,
+      "compression_events": 1,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.062>0.9"
+      ],
+      "elapsed_s": 0.549
+    },
+    {
+      "mode": "401",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:41+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.898125,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "[auth] 鉴权失败（HTTP 401）{\"error\": \"unauthorized\"}",
+      "fatal_reason": "[auth] 鉴权失败（HTTP 401）{\"error\": \"unauthorized\"}",
+      "summary_failures_by_kind": {
+        "auth": 2
+      },
+      "summary_calls": 1,
+      "submit_states": {
+        "unavailable": 2
+      },
+      "submit_reasons": {
+        "auth": 2
+      },
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 4.01
+    },
+    {
+      "mode": "401",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:45+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "[auth] 鉴权失败（HTTP 401）{\"error\": \"unauthorized\"}",
+      "summary_failures_by_kind": {
+        "auth": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 0.546
+    },
+    {
+      "mode": "401",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:45+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.896,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "[auth] 鉴权失败（HTTP 401）{\"error\": \"unauthorized\"}",
+      "fatal_reason": "[auth] 鉴权失败（HTTP 401）{\"error\": \"unauthorized\"}",
+      "summary_failures_by_kind": {
+        "auth": 2
+      },
+      "summary_calls": 1,
+      "submit_states": {
+        "unavailable": 2
+      },
+      "submit_reasons": {
+        "auth": 2
+      },
+      "fallback_reasons": {
+        "auth": 2
+      },
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 1.594
+    },
+    {
+      "mode": "401",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:47+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "[auth] 鉴权失败（HTTP 401）{\"error\": \"unauthorized\"}",
+      "summary_failures_by_kind": {
+        "auth": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 0.547
+    },
+    {
+      "mode": "quota",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:48+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.898125,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "[quota] 服务端返回错误（code=1310）",
+      "fatal_reason": "[quota] 服务端返回错误（code=1310）",
+      "summary_failures_by_kind": {
+        "quota": 1,
+        "auth": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {
+        "unavailable": 2
+      },
+      "submit_reasons": {
+        "quota": 1,
+        "auth": 1
+      },
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 5.75
+    },
+    {
+      "mode": "quota",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:53+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "[quota] 服务端返回错误（code=1310）",
+      "summary_failures_by_kind": {
+        "quota": 1,
+        "auth": 37
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 0.536
+    },
+    {
+      "mode": "quota",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:54+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.896,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "[quota] 服务端返回错误（code=1310）",
+      "fatal_reason": "[quota] 服务端返回错误（code=1310）",
+      "summary_failures_by_kind": {
+        "quota": 1,
+        "auth": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {
+        "unavailable": 2
+      },
+      "submit_reasons": {
+        "quota": 1,
+        "auth": 1
+      },
+      "fallback_reasons": {
+        "quota": 1,
+        "auth": 1
+      },
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 1.101
+    },
+    {
+      "mode": "quota",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:55+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "[quota] 服务端返回错误（code=1310）",
+      "summary_failures_by_kind": {
+        "quota": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": 0,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 0.549
+    },
+    {
+      "mode": "timeout",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:12:56+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.85575,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "timeout": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {
+        "failed": 38
+      },
+      "submit_reasons": {
+        "timeout": 38
+      },
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 114,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 207.878
+    },
+    {
+      "mode": "timeout",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:16:23+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "timeout": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 114,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 203.29
+    },
+    {
+      "mode": "timeout",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:19:47+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.796375,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "timeout": 12
+      },
+      "summary_calls": 12,
+      "submit_states": {
+        "failed": 8
+      },
+      "submit_reasons": {
+        "timeout": 8
+      },
+      "fallback_reasons": {
+        "timeout": 4
+      },
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 36,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 65.536
+    },
+    {
+      "mode": "timeout",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:20:52+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "timeout": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 3,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 5.864
+    },
+    {
+      "mode": "badjson",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:20:58+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.8995,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 38,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 268
+      },
+      "summary_calls": 268,
+      "submit_states": {
+        "pending": 184,
+        "failed": 78
+      },
+      "submit_reasons": {
+        "parse": 262
+      },
+      "fallback_reasons": {
+        "parse": 6,
+        "sync_fail_streak": 16
+      },
+      "partial_results": 0,
+      "sync_calls": 6,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 268,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 12.494
+    },
+    {
+      "mode": "badjson",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:11+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 38,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 1.449
+    },
+    {
+      "mode": "badjson",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:12+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.851875,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 22
+      },
+      "summary_calls": 22,
+      "submit_states": {
+        "failed": 8,
+        "pending": 10
+      },
+      "submit_reasons": {
+        "parse": 18
+      },
+      "fallback_reasons": {
+        "parse": 4
+      },
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 22,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 2.063
+    },
+    {
+      "mode": "badjson",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:14+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 0.538
+    },
+    {
+      "mode": "length",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:15+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.8995,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 38,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "truncated": 268
+      },
+      "summary_calls": 268,
+      "submit_states": {
+        "pending": 184,
+        "failed": 78
+      },
+      "submit_reasons": {
+        "truncated": 262
+      },
+      "fallback_reasons": {
+        "truncated": 6,
+        "sync_fail_streak": 16
+      },
+      "partial_results": 0,
+      "sync_calls": 6,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 268,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 12.372
+    },
+    {
+      "mode": "length",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:27+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "truncated": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 38,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 1.283
+    },
+    {
+      "mode": "length",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:28+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.851875,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "truncated": 22
+      },
+      "summary_calls": 22,
+      "submit_states": {
+        "failed": 8,
+        "pending": 10
+      },
+      "submit_reasons": {
+        "truncated": 18
+      },
+      "fallback_reasons": {
+        "truncated": 4
+      },
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 22,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 2.086
+    },
+    {
+      "mode": "length",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:30+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "truncated": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 0.552
+    },
+    {
+      "mode": "http_500",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:21:31+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.85575,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {
+        "failed": 38
+      },
+      "submit_reasons": {
+        "http": 38
+      },
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 114,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 150.156
+    },
+    {
+      "mode": "http_500",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:24:01+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 114,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 145.675
+    },
+    {
+      "mode": "http_500",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:26:27+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.796375,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 12
+      },
+      "summary_calls": 12,
+      "submit_states": {
+        "failed": 8
+      },
+      "submit_reasons": {
+        "http": 8
+      },
+      "fallback_reasons": {
+        "http": 4
+      },
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 36,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 47.307
+    },
+    {
+      "mode": "http_500",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:27:14+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 3,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 4.32
+    },
+    {
+      "mode": "http_429",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:27:18+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.85575,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {
+        "failed": 38
+      },
+      "submit_reasons": {
+        "http": 38
+      },
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 114,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 149.857
+    },
+    {
+      "mode": "http_429",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:29:48+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 114,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 145.711
+    },
+    {
+      "mode": "http_429",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:32:14+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.796375,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 12
+      },
+      "summary_calls": 12,
+      "submit_states": {
+        "failed": 8
+      },
+      "submit_reasons": {
+        "http": 8
+      },
+      "fallback_reasons": {
+        "http": 4
+      },
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 36,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 47.494
+    },
+    {
+      "mode": "http_429",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:01+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "http": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 3,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 4.382
+    },
+    {
+      "mode": "garbage",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:06+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.8995,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 38,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 268
+      },
+      "summary_calls": 268,
+      "submit_states": {
+        "pending": 184,
+        "failed": 78
+      },
+      "submit_reasons": {
+        "parse": 262
+      },
+      "fallback_reasons": {
+        "parse": 6,
+        "sync_fail_streak": 16
+      },
+      "partial_results": 0,
+      "sync_calls": 6,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 268,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 17.145
+    },
+    {
+      "mode": "garbage",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:23+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 1.49275,
+      "hard_breach_steps": 30,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 38
+      },
+      "summary_calls": 38,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 38,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=30",
+        "max_view_over_budget=1.493>0.9"
+      ],
+      "elapsed_s": 1.474
+    },
+    {
+      "mode": "garbage",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:24+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.851875,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 2,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 22
+      },
+      "summary_calls": 22,
+      "submit_states": {
+        "failed": 8,
+        "pending": 10
+      },
+      "submit_reasons": {
+        "parse": 18
+      },
+      "fallback_reasons": {
+        "parse": 4
+      },
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 22,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 2.662
+    },
+    {
+      "mode": "garbage",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:27+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.419125,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 0,
+      "compression_events": 0,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {
+        "parse": 1
+      },
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.419>0.9"
+      ],
+      "elapsed_s": 0.562
+    },
+    {
+      "mode": "script",
+      "fixture": "chat_support",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:28+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.8705,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 37,
+      "compression_events": 38,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 32,
+      "submit_states": {
+        "done": 32
+      },
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {
+        "A": 76
+      },
+      "server_requests_total": 32,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 7.778
+    },
+    {
+      "mode": "script",
+      "fixture": "chat_support",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:35+0800",
+      "steps": 60,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.7785,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 14,
+      "compression_events": 21,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 21,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 21,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 1.003
+    },
+    {
+      "mode": "script",
+      "fixture": "dev_autocondense",
+      "strategy": "autocondense",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:36+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 0.80225,
+      "hard_breach_steps": 0,
+      "soft_overflow_steps": 3,
+      "compression_events": 3,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 14,
+      "submit_states": {
+        "done": 8,
+        "pending": 2
+      },
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 4,
+      "scenes": {
+        "A": 6
+      },
+      "server_requests_total": 14,
+      "requests_after_fatal": null,
+      "verdict": "PASS",
+      "verdict_problems": [],
+      "elapsed_s": 2.422
+    },
+    {
+      "mode": "script",
+      "fixture": "dev_autocondense",
+      "strategy": "blob_baseline",
+      "usable_tokens": 8000,
+      "reserve_tokens": 1500,
+      "started_at": "2026-12-26T19:33:39+0800",
+      "steps": 4,
+      "all_views_legal": true,
+      "view_issues": [],
+      "max_view_over_budget": 2.06175,
+      "hard_breach_steps": 2,
+      "soft_overflow_steps": 1,
+      "compression_events": 1,
+      "unavailable_reason": "",
+      "fatal_reason": "",
+      "summary_failures_by_kind": {},
+      "summary_calls": 1,
+      "submit_states": {},
+      "submit_reasons": {},
+      "fallback_reasons": {},
+      "partial_results": 0,
+      "sync_calls": 0,
+      "scenes": {},
+      "server_requests_total": 1,
+      "requests_after_fatal": null,
+      "verdict": "FAIL",
+      "verdict_problems": [
+        "hard_breach_steps=2",
+        "max_view_over_budget=2.062>0.9"
+      ],
+      "elapsed_s": 0.557
+    }
+  ]
+}
